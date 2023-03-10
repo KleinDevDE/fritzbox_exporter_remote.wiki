@@ -1,6 +1,3 @@
-## Overview
-[Home](/)
-
 ## Installation/Configuration
  [FRITZ!Box](FRITZ!Box-Configuration)  
 
