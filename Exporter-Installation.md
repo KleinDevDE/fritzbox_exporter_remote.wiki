@@ -8,7 +8,7 @@ My tutorial uses the fork from [sberk42](https://github.com/sberk42), you can fo
 ## 1. Files
 1. Copy the Contents of `server/` on your server to `/opt/fritzbox_exporter`
    1. Otherwise the configuration files are missing and the container wont start, because this repo is hard-coded to `/opt/fritzbox_exporter`
-2. Copy the `.env.sample` to `.env` and fill the required fields.  
+2. Copy/Rename the `.env.sample` to `.env`
 
 ## 2. .env File  
 1. Copy the `.env.sample` to `.env`
