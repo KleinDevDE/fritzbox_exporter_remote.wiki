@@ -16,5 +16,6 @@ Login to your FRITZ!Box (Mostly by visiting http://fritz.box/)
 ### Enable TR-064
 1. Enable "Zugriff für Anwendungen zulassen"
 2. Enable "Statusinformationen über UPnP übertragen"
+3. Save the settings
 ![image](https://user-images.githubusercontent.com/13904220/224430838-48ece77c-5c3a-44d7-8044-233d041bcf7b.png)
 
