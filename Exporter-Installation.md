@@ -27,7 +27,7 @@ If you're having an FRITZ!Box Cable (not DSL), then you need to replace the data
 
 
 ## 4. First start  
-At the first start, a script will install nginx inside the exporter docker.  
+At the first start, a script will install nginx inside the exporter docker container.  
 This is needed because the URL "fritz.box" is hard-coded in the exporter.  
 To make the requests to "fritz.box" work anyway, there is a hosts entry with `127.0.0.1 fritz.box` and 2 reverse proxies which listen to the domain `fritz.box` and forward the request to the GATEWAY_URL.  
 
