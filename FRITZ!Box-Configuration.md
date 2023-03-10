@@ -1,14 +1,12 @@
-# FRITZ!Box Configuration
-
-#### 1. Add Port Forwarding Rules  
+### 1. Add Port Forwarding Rules  
 So that the reverse proxy can be reached remotely, we need 2 port shares in the FRITZ!Box.  
 See: [Add Port Forwarding Rules](Add-Port-Forwarding-Rules)  
 
-#### 2. Enable TR 064
+### 2. Enable TR 064
 In order for the statistics to be retrieved in the FRITZ!Box in the first place, TR-064 must be activated.  
 See: [Enable TR 064](Enable-TR-064)
 
-#### 3. Add User
+### 3. Add User
 You can create a new user if you want.  
 For security reasons I recommend to create a new user for the exporter.   
 See: [Add User](Add-User)  
