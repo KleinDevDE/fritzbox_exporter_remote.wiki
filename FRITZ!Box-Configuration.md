@@ -11,7 +11,7 @@ You can create a new user if you want.
 For security reasons I recommend to create a new user for the exporter.   
 See: [Add User](FRITZ!Box-Configuration-%7C-Add-User)  
 
-### External Access to the FRITZ!Box  
+### 4. External Access to the FRITZ!Box  
 To gain remote access to the FRITZ!Box, you need one of the following options:
 - Direct access from your remote server to the FRITZ!Box itself.
 - A FRITZ!Box connected to MyFRITZ!
