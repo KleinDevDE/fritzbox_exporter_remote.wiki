@@ -11,4 +11,6 @@
 
 ## Troubleshooting
 
+[Exporter](Troubleshooting-%7C-Exporter)
+
 [Grafana](Troubleshooting-%7C-Grafana)
