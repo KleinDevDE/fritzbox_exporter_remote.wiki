@@ -1,0 +1,1 @@
+Link to the dashboard: https://grafana.com/grafana/dashboards/12579-fritz-box-status/
