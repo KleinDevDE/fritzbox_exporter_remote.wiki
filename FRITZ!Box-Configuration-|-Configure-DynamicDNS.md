@@ -2,7 +2,7 @@ DynDNS is a possible option, which ensures an external access to the FRITZ!Box.
 
 It is best to keep your DynDNS address secret.  
 With the help of this, others can access your IP address,  
-which could allow them to attack your Internet access via DDOS requests.
+which could allow them to attack your Internet access via DDOS requests for example.
 
 ### Useful links  
 
